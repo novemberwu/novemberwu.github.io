@@ -63,5 +63,10 @@ In Unit 3, students progress from *using* objects to *building complete classes 
 
 ---
 
-## Unit 4: Data Collection (Upcoming)
-* 1D Arrays, `ArrayList`, 2D Arrays, and standard dataset traversal algorithms.
+## Unit 4: Data Collection
+In Unit 4, students move from single values and custom objects to storing, encapsulating, and traversing collections of data:
+
+* **[Unit 4 Lab 1: One-Dimensional (1D) Arrays](unit4_lab1_1d_arrays.html)**
+  * Declaring and instantiating 1D arrays with `new`, diagnosing type mismatch errors, reading `.length`, and understanding default element values.
+  * Guided **Predict & Run** and **Investigate & Modify** activities with `ArrayRunner.java` and `ArrayManager.java` (1D arrays as `private` instance variables, overloaded constructors, and reference aliasing).
+  * Student implementation tasks: `ArrayTypesLab.java`, `ScoreBoard.java`, and a defensive-copy aliasing challenge.
