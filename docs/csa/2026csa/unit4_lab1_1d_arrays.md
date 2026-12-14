@@ -568,4 +568,4 @@ With a defensive copy, `game2` owns its own separate array on the heap, so mutat
 ---
 
 ## Looking Ahead to Unit 4 Lab 2
-In this lab, you learned how to declare, instantiate, and encapsulate 1D arrays and read their `.length`. In **Unit 4 Lab 2**, you will use **initializer lists**, **index access**, and **loops** to traverse and transform 1D arrays!
+In this lab, you learned how to declare, instantiate, and encapsulate 1D arrays and read their `.length`. In **[Unit 4 Lab 2: Initializer Lists, Traversals & 1D Array Algorithms](unit4_lab2_array_traversals.html)**, you will use **initializer lists**, **index access**, and **loops** to traverse and transform 1D arrays!
