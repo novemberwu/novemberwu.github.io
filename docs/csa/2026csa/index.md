@@ -70,3 +70,7 @@ In Unit 4, students move from single values and custom objects to storing, encap
   * Declaring and instantiating 1D arrays with `new`, diagnosing type mismatch errors, reading `.length`, and understanding default element values.
   * Guided **Predict & Run** and **Investigate & Modify** activities with `ArrayRunner.java` and `ArrayManager.java` (1D arrays as `private` instance variables, overloaded constructors, and reference aliasing).
   * Student implementation tasks: `ArrayTypesLab.java`, `ScoreBoard.java`, and a defensive-copy aliasing challenge.
+* **[Unit 4 Lab 2: Initializer Lists, Traversals & 1D Array Algorithms](unit4_lab2_array_traversals.html)**
+  * Creating arrays with initializer lists, direct index access and bounds safety (`ArrayIndexOutOfBoundsException` & `NullPointerException`), and traversing arrays with standard `for`, `while`, and enhanced `for` (for-each) loops.
+  * Guided **Predict & Run** and **Investigate & Modify** activities with `ArrayTraversalDemo.java` exposing the enhanced `for` loop mutation trap and off-by-one errors.
+  * Student implementation tasks covering all standard AP CSA 1D array algorithms: `WeatherStats.java`, `ArrayTransformer.java`, and `Sound.java` (modeled after AP CSA 2011 FRQ #1).
